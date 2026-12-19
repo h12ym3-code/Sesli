@@ -2,7 +2,7 @@ plugins { id 'com.android.application' }
 
 android {
     namespace 'dev.sesli'
-    compileSdk 34
+    compileSdk 35
     defaultConfig {
         applicationId 'dev.sesli.sohbet'
         minSdk 26
